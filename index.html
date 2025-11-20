@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alchemist Saga</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Alchemist Saga</h1>
+    <div class="subtitle">Educational chemistry simulation</div>
+</header>
+
+<div class="container">
+    
+    <!-- Left: Elements List -->
+    <aside class="panel" id="elements-panel"></aside>
+
+    <!-- Center: Crucible -->
+    <main class="panel crucible">
+        <div id="slots"></div>
+
+        <div class="controls">
+            <button id="mixBtn">Mix</button>
+            <button id="clearBtn">Clear</button>
+            <button id="hintBtn">Hint</button>
+        </div>
+
+        <div id="log" class="log"></div>
+    </main>
+
+    <!-- Right: Discovered Substances -->
+    <aside class="panel" id="discovered-panel"></aside>
+</div>
+
+<!-- Order is important -->
+<script src="elements.js"></script>
+<script src="recipies.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
+
